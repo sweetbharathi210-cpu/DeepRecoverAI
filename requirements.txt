@@ -1,0 +1,8 @@
+﻿streamlit
+google-genai
+langchain-text-splitters
+langchain-community
+faiss-cpu
+sentence-transformers
+pypdf
+pandas
